@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797464374
+# GA6 Chart Extraction
+
+Extracted revenue values via automated script.
